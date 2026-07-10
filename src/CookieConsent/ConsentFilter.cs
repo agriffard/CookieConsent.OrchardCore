@@ -31,7 +31,7 @@ namespace CookieConsent.OrchardCore
             {
                 if (_scriptsCache == null)
                 {
-                    var settings = (await _siteService.GetSiteSettingsAsync()).As<ConsentSettings>();
+                    var settings = (await _siteService.GetSiteSettingsAsync()).GetOrCreate<ConsentSettings>();
 
                     _scriptsCache = new HtmlString($"<script src=\"/CookieConsent.OrchardCore/Scripts/cookieconsent.js\"></script>\n<script>window.CookieConsent.init({{modalMainTextMoreLink:null,barTimeout:1000,theme:{{barColor:'{settings.BarColor}',barTextColor:'{settings.BarTextColor}',barMainButtonColor: '{settings.BarMainButtonColor}',barMainButtonTextColor:'{settings.BarMainButtonTextColor}',modalMainButtonColor: '{settings.ModalMainButtonColor}',modalMainButtonTextColor:'{settings.ModalMainButtonTextColor}',}},{settings.Language},{settings.Categories},{settings.Services}}});</script>");
                 }
