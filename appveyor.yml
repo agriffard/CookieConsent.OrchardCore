@@ -26,6 +26,6 @@ deploy:
       branch: master
     server: https://www.nuget.org/api/v2/package
     api_key:
-      secure: W+4vaJYayDP/5sNjIHhJYmhR4FGLDoRCrRXSDpwqbhpUFnUEliXG4q6W3pUMpIHB
+      secure: 84hu4Vidx8SOrdBL5EF2TXv9uPzvHfL6LG855Uj3t5Z/O7iY1b3tQYcaRmUb2dH8
     skip_symbols: true
     artifact: /.*\.nupkg/  
